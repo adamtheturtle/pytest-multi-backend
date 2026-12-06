@@ -19,7 +19,7 @@ jobs:
       matrix:
         python-version: ['3.12', '3.14']
         platform: [ubuntu-latest, windows-latest]
-        hook-stage: [pre-commit, pre-push, manual]
+        group: [lint-pre-commit, lint-pre-push, lint-manual]
 
     runs-on: ${{ matrix.platform }}
 
@@ -37,7 +37,7 @@ jobs:
           prek-version: 0.4.11
           extra-args: >-
             --all-files
-            --hook-stage ${{ matrix.hook-stage }}
+            --group ${{ matrix.group }}
             --verbose
         env:
           # Avoid intermittent uv distribution cache rename failures while
