@@ -158,7 +158,7 @@ def backend_fixture(
             request: The pytest request for the current backend.
 
         Yields:
-            Enum: The backend for the current test.
+            The backend for the current test.
         """
         parameters: Mapping[str, object] = vars(request)
         backend = _backend_parameter(value=parameters["param"])
