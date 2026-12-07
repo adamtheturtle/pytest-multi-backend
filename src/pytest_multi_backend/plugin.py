@@ -16,7 +16,7 @@ from pytest_multi_backend._markers import SKIP_MARKER_OPTION, skip_marked_items
 
 
 @beartype
-def pytest_addoption(parser: pytest.Parser) -> None:
+def pytest_addoption(parser: pytest.Parser, /) -> None:
     """Add the options which skip backends and markers.
 
     Args:
@@ -81,6 +81,7 @@ def _check_skipped_backends(*, config: pytest.Config) -> None:
 def pytest_collection_modifyitems(
     config: pytest.Config,
     items: list[pytest.Item],
+    /,
 ) -> None:
     """Check the skip options and apply the marker skips.
 
