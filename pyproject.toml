@@ -92,7 +92,7 @@ dev = [
     # ``sphinxcontrib-towncrier`` renders unreleased news fragments
     # as Markdown in docs/source/unreleased.md during Sphinx builds.
     "sphinxcontrib-towncrier==0.5.0a0",
-    "strict-kwargs==2026.11.14",
+    "strict-kwargs==2026.12.6",
     "sybil==10.2.0",
     "towncrier==26.9.0",
     "ty==1.0.0",
@@ -461,3 +461,10 @@ whitelines = 1
 [tool.no_defaults]
 private_only = true
 per_file_enforcement."tests/**" = "all"
+
+[tool.strict_kwargs]
+# Existing callable contracts retained during the KW003 rollout.
+ignore_definitions = [
+    "src.pytest_multi_backend.plugin.pytest_addoption",
+    "src.pytest_multi_backend.plugin.pytest_collection_modifyitems",
+]
