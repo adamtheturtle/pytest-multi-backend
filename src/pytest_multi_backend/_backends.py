@@ -154,8 +154,11 @@ def backend_fixture(
     ) -> Generator[Enum]:
         """Run a test against one backend.
 
+        Args:
+            request: The pytest request for the current backend.
+
         Yields:
-            The backend which the test is running against.
+            Enum: The backend for the current test.
         """
         parameters: Mapping[str, object] = vars(request)
         backend = _backend_parameter(value=parameters["param"])
