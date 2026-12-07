@@ -108,5 +108,3 @@ rst_prolog = f"""
 .. |github-owner| replace:: adamtheturtle
 .. |github-repository| replace:: pytest-multi-backend
 """
-
-coverage_modules = ["pytest_multi_backend"]
