@@ -461,10 +461,3 @@ whitelines = 1
 [tool.no_defaults]
 private_only = true
 per_file_enforcement."tests/**" = "all"
-
-[tool.strict_kwargs]
-# Existing callable contracts retained during the KW003 rollout.
-ignore_definitions = [
-    "src.pytest_multi_backend.plugin.pytest_addoption",
-    "src.pytest_multi_backend.plugin.pytest_collection_modifyitems",
-]
