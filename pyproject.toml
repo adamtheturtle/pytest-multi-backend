@@ -8,7 +8,7 @@ requires = [
 [project]
 name = "pytest-multi-backend"
 description = "Run one pytest suite against several interchangeable backends."
-readme = { file = "README.rst", content-type = "text/x-rst" }
+readme = { file = "README.md", content-type = "text/markdown" }
 keywords = [
     "backend",
     "fake",
@@ -284,7 +284,7 @@ MASTER.load-plugins = [
 MASTER.per-file-ignores = [
     "docs/source/conf.py:invalid-name",
     "docs/source/doccmd_*.py:invalid-name",
-    "doccmd_README_rst_*.py:invalid-name",
+    "doccmd_README_md_*.py:invalid-name",
 ]
 # Pickle collected data for later comparisons.
 MASTER.persistent = true
